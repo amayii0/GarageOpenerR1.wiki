@@ -33,6 +33,7 @@ The current software is composed of :
 - An HTML template file containing some [jQuery Mobile](http://jquerymobile.com/) code and controls
 - A Python Pins module to access the GPIO of the Raspberry Pi
 - A Python go module to run Flask and support the AJAX queries
+
 What is present in the repository is the raw software. It's in no way fancy or overwhelm of features. It's just what I was able to achieve from what I've learnt.
 
 ## Test bed
