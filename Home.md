@@ -7,6 +7,7 @@ My target was to be able to control and monitor my garage door from my smartphon
 
 ## Current state
 Currently the state for doors is read every 0.5s. Two switches are used for both open/close state. A relay is used to command the motor. Current code still outputs some debug:
+
 ![Version as of 2014-10-12](http://i61.tinypic.com/2d18cbs.png)
 
 ## Some background
