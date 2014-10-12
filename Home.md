@@ -37,5 +37,5 @@ The current software is composed of :
 What is present in the repository is the raw software. It's in no way fancy or overwhelm of features. It's just what I was able to achieve from what I've learnt.
 
 ## Test bed
-My test bed is pretty simple, a RPi, a relay and two switches. To hold things tight, a few ties is all you need. Here is a picture of it. LAN cable is for desktop debug and WIFI dongle for garage use.
+My test bed is pretty simple, a RPi, a relay and two switches. To hold things tight, a few zip ties is all you need. Here is a picture of it. LAN cable is for desktop debug and WIFI dongle for garage use.
 ![Test bed](http://i61.tinypic.com/noxzl1.jpg)
