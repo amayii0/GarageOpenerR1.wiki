@@ -38,4 +38,8 @@ What is present in the repository is the raw software. It's in no way fancy or o
 
 ## Test bed
 My test bed is pretty simple, a RPi, a relay and two switches. To hold things tight, a few zip ties is all you need. Here is a picture of it. LAN cable is for desktop debug and WIFI dongle for garage use.
-![Test bed](http://i61.tinypic.com/noxzl1.jpg)
+![Test bed with simulated magnetic switches](http://i61.tinypic.com/noxzl1.jpg)
+
+## Live system
+RPi is connected to motor only for now, swiches will follow. I must wait a bit to get my heat-shrinking tubing. I should also be more steady. Sorry for blur.
+![RPi to motor, no magnetic switches yet](http://i58.tinypic.com/1zfsbwi.jpg)
