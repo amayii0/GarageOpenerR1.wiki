@@ -3,12 +3,7 @@
 ## Purpose
 Control garage motor from a smartphone or any device able to browse a webpage (with AJAX!).
 The project was started as I only had one remote for my garage. How fun was it to buy a second one? Not enough.
-My target was to be able to control **and** monitor my garage door from my smartphone with a single page. I haven't put any fancy security around it as the RPi is not exposed outside of my LAN. Thereby I rely on VPN to access the web page. Using an Android smartphone it's very easy to both setup a VPN and add a webpage to my homescreen.
-
-## Current state
-Currently the state for doors is read every 0.5s. Two switches are used for both open/close state. A relay is used to command the motor. Current code still outputs some debug. Below screenshot is from a Nexus 5.
-
-![Version as of 2014-10-12](http://i61.tinypic.com/2d18cbs.png)
+My target was to be able to control **and** monitor my garage door from my smartphone with a single page. I haven't put any fancy security around it as the RPi is not exposed outside of my LAN. Thereby I rely on VPN to access the web page. Using an Android smartphone it's very easy to both setup a VPN and add a webpage to my homescreen. All i needed was the software for it.
 
 ## Some background
 ### What I found online
@@ -33,6 +28,7 @@ The current state of the project includes following hardware :
 A limitation I still have is that I don't know when the door is halfway, stopped or still moving. This is also why I'd like to later add an old webcam to stream from inside the garage. Probably I'll actually add some sensor to monitor the motor itself.
 
 ## Software stack
+### General stuff
 The software relies on [Python](https://www.python.org/), [Flask](http://flask.pocoo.org/) and [WiringPi GPIO Python module](http://wiringpi.com/the-gpio-utility/). As explained in background, I started from the tutorial [Raspberry Pi control from mobile device or desktop web browser ](http://electronicsbyexamples.blogspot.be/2014/02/raspberry-pi-control-from-mobile-device.html) published by Frédérick Blais.
 The current software is composed of :
 - An HTML template file containing some [jQuery Mobile](http://jquerymobile.com/) code and controls
@@ -41,11 +37,18 @@ The current software is composed of :
 
 What is present in the repository is the raw software. It's in no way fancy or overwhelm of features. It's just what I was able to achieve from what I've learnt.
 
-## Test bed
+### Current interface
+Currently the state for doors is read every 0.5s. Two switches are used for both open/close state. A relay is used to command the motor. Current code still outputs some debug. Below screenshot is from a Nexus 5.
+
+![Version as of 2014-10-12](http://i61.tinypic.com/2d18cbs.png)
+
+## Hardware
+
+### Test bed
 My test bed is pretty simple, a RPi, a relay and two switches. To hold things tight, a few zip ties is all you need. Here is a picture of it. LAN cable is for desktop debug and WIFI dongle for garage use.
 ![Test bed with simulated magnetic switches](http://i61.tinypic.com/noxzl1.jpg)
 
-## Live system
+### Live system
 RPi is connected to motor only for now, swiches will follow. I must wait a bit to get my heat-shrinking tubing. I should also be more steady. Sorry for blur.
 ![RPi to motor, no magnetic switches yet](http://i58.tinypic.com/1zfsbwi.jpg)
 The blue, yellow and green cables on the left are for the magnetic switches.
