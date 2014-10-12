@@ -5,6 +5,10 @@ Control garage motor from a smartphone or any device able to browse a webpage (w
 The project was started as I only had one remote for my garage. How fun was it to buy a second one? Not enogh.
 My target was to be able to control and monitor my garage door from my smartphone. I haven't put any fancy security around it as the RPi is not exposed outside of my LAN. Thereby I rely on VPN to access the web page. Using an Android smartphone it's very easy to both setup a VPN and add a webpage to my homescreen.
 
+## Current state
+Currently the state for doors is read every 0.5s. Two switches are used for both open/close state. A relay is used to command the motor. Current code still outputs some debug:
+![Version as of 2014-10-12](http://i61.tinypic.com/2d18cbs.png)
+
 ## Some background
 ### What I found online
 As a programmer, I like to reuse tutorials or already "production level" code. In this case I wasn't happy with what I found :
