@@ -43,3 +43,6 @@ My test bed is pretty simple, a RPi, a relay and two switches. To hold things ti
 ## Live system
 RPi is connected to motor only for now, swiches will follow. I must wait a bit to get my heat-shrinking tubing. I should also be more steady. Sorry for blur.
 ![RPi to motor, no magnetic switches yet](http://i58.tinypic.com/1zfsbwi.jpg)
+The blue, yellow and green cables on the left are for the magnetic switches.
+* Blue is the GND
+* Yellow and green are pins 18 (open state) and 27 (closed state).
