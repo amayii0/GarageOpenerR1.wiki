@@ -6,7 +6,7 @@ The project was started as I only had one remote for my garage. How fun was it t
 My target was to be able to control and monitor my garage door from my smartphone. I haven't put any fancy security around it as the RPi is not exposed outside of my LAN. Thereby I rely on VPN to access the web page. Using an Android smartphone it's very easy to both setup a VPN and add a webpage to my homescreen.
 
 ## Current state
-Currently the state for doors is read every 0.5s. Two switches are used for both open/close state. A relay is used to command the motor. Current code still outputs some debug:
+Currently the state for doors is read every 0.5s. Two switches are used for both open/close state. A relay is used to command the motor. Current code still outputs some debug. Below screenshot is from a Nexus 5.
 
 ![Version as of 2014-10-12](http://i61.tinypic.com/2d18cbs.png)
 
