@@ -61,7 +61,7 @@ The blue, yellow and green cables on the left are for the magnetic switches.
 This is now a direct cardboard with zip ties.
 
 ### Fritzing schematics
-Fritzing schematic for with 20x4 I2C LCD, open/close switches and relay.
+Fritzing schematic with 20x4 I2C LCD, open/close switches and relay.
 ![](http://i61.tinypic.com/16gihkx.jpg)
 
 ### Live system
