@@ -35,22 +35,34 @@ The current software is composed of :
 - A Python Pins module to access the GPIO of the Raspberry Pi
 - A Python go module to run Flask and support the AJAX queries
 
-What is present in the repository is the raw software. It's in no way fancy or overwhelm of features. It's just what I was able to achieve from what I've learnt.
+What is present in the repository is the raw software. It's in no way fancy or overwhelm of features. It's just what I was able to achieve from what I've learned.
 
 ### Current interface
-Currently the state for doors is read every 0.5s. Two switches are used for both open/close state. A relay is used to command the motor. Current code still outputs some debug. Below screenshot is from a Nexus 5.
+Currently the state for doors is read every 0.5s. Two switches are used for both open/close state. A relay is used to command the motor. Current code still outputs some debug. Below screen shot is from a Nexus 5.
 
 ![Version as of 2014-10-12](http://i61.tinypic.com/2d18cbs.png)
 
-## Hardware
+## Hardware - Alpha
 
 ### Test bed
 My test bed is pretty simple, a RPi, a relay and two switches. To hold things tight, a few zip ties is all you need. Here is a picture of it. LAN cable is for desktop debug and WIFI dongle for garage use.
 ![Test bed with simulated magnetic switches](http://i61.tinypic.com/noxzl1.jpg)
 
 ### Live system
-RPi is connected to motor only for now, swiches will follow. I must wait a bit to get my heat-shrinking tubing. I should also be more steady. Sorry for blur.
+RPi is connected to motor only for now, switches will follow. I must wait a bit to get my heat-shrinking tubing. I should also be more steady. Sorry for blur.
 ![RPi to motor, no magnetic switches yet](http://i58.tinypic.com/1zfsbwi.jpg)
 The blue, yellow and green cables on the left are for the magnetic switches.
 * Blue is the GND
 * Yellow and green are pins 18 (open state) and 27 (closed state).
+
+## Hardware - Beta
+
+### Test bed
+This is now a direct cardboard with zip ties.
+
+### Fritzing schematics
+Fritzing schematic for with 20x4 I2C LCD, open/close switches and relay.
+![](http://i61.tinypic.com/16gihkx.jpg)
+
+### Live system
+Not yet installed.
