@@ -40,17 +40,17 @@ What is present in the repository is the raw software. It's in no way fancy or o
 ### Current interface
 Currently the state for doors is read every 0.5s. Two switches are used for both open/close state. A relay is used to command the motor. Current code still outputs some debug. Below screen shot is from a Nexus 5.
 
-![Version as of 2014-10-12](http://i61.tinypic.com/2d18cbs.png)
+![Version as of 2014-10-12](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/web-ui-01.png)
 
 ## Hardware - Alpha
 
 ### Test bed
 My test bed is pretty simple, a RPi, a relay and two switches. To hold things tight, a few zip ties is all you need. Here is a picture of it. LAN cable is for desktop debug and WIFI dongle for garage use.
-![Test bed with simulated magnetic switches](http://i61.tinypic.com/noxzl1.jpg)
+![Test bed with simulated magnetic switches](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Alpha-TestBed.jpg)
 
 ### Live system
 RPi is connected to motor only for now, switches will follow. I must wait a bit to get my heat-shrinking tubing. I should also be more steady. Sorry for blur.
-![RPi to motor, no magnetic switches yet](http://i58.tinypic.com/1zfsbwi.jpg)
+![RPi to motor, no magnetic switches yet](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Alpha-Live.jpg)
 The blue, yellow and green cables on the left are for the magnetic switches.
 * Blue is the GND
 * Yellow and green are pins 18 (open state) and 27 (closed state).
@@ -58,11 +58,21 @@ The blue, yellow and green cables on the left are for the magnetic switches.
 ## Hardware - Beta
 
 ### Test bed
-This is now a direct cardboard with zip ties.
+This is now a direct cardboard with zip ties. The LCD and relay are also bundled.
+The LCD is 4x20. First 2 lines display welcome and date/time. Last 2 lines cycle between pins states and network state (eth0/wan0 IPs). The door state line is a nice GFX to say :
+* | | is open
+* |-| is operating
+* |.| is closed
+![Network state](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-TestBed-01.jpg)
+![Door state](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-TestBed-02.jpg)
 
 ### Fritzing schematics
 Fritzing schematic with 20x4 I2C LCD, open/close switches and relay.
-![](http://i61.tinypic.com/16gihkx.jpg)
+![](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Schema.png)
 
 ### Live system
-Not yet installed.
+The beta HW is now "production level" as it fits nicely in an old screws box. I kept one separator to host relay and misc cables while RPi stands at lower level.
+You might notice the Synology on the right side, it is used to power the RPi directly.
+![By night with modem, switch and NAS](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Live-01.jpg)
+![Close view of screws box](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Live-02.jpg)
+![By night, inner view from top.](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Live-03.jpg)
