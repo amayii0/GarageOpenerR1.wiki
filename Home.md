@@ -59,7 +59,7 @@ The blue, yellow and green cables on the left are for the magnetic switches.
 
 ### Test bed
 This is now a direct cardboard with zip ties. The LCD and relay are also bundled.
-The LCD is 4x20. First 2 lines display welcome and date/time. Last 2 lines cycle between pins states and network state (eth0/wan0 IPs). The door state line is a nice GFX to say :
+The LCD is 20x4. First 2 lines display welcome and date/time. Last 2 lines cycle between pins states and network state (eth0/wan0 IPs). The door state line is a nice GFX to say :
 * | | is open
 * |-| is operating
 * |.| is closed
@@ -68,11 +68,15 @@ The LCD is 4x20. First 2 lines display welcome and date/time. Last 2 lines cycle
 
 ### Fritzing schematics
 Fritzing schematic with 20x4 I2C LCD, open/close switches and relay.
+The only addition is the I2C LCD screen. I prefered that to the 18x2 I had.
 ![](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Schema.png)
 
 ### Live system
 The beta HW is now "production level" as it fits nicely in an old screws box. I kept one separator to host relay and misc cables while RPi stands at lower level.
 You might notice the Synology on the right side, it is used to power the RPi directly.
-![By night with modem, switch and NAS](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Live-01.jpg)
-![Close view of screws box](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Live-02.jpg)
-![By night, inner view from top.](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Live-03.jpg)
+By night with modem, switch and NAS.
+![](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Live-01.jpg)
+Close view of screws box, the LCD shows door' state and Open/Close/Relay pinout.
+![](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Live-02.jpg)
+By night, inner view from top.
+![](https://github.com/amayii0/GarageOpenerR1/blob/master/wiki-resources/Beta-Live-03.jpg)
