@@ -1,5 +1,8 @@
 # Welcome to the GarageOpenerR1 wiki!
 
+## Introduction
+This is part of an instructable. Please see it at : https://www.instructables.com/id/Garage-Door-Opener-Using-a-Raspberry-Pi/
+
 ## Purpose
 Control garage motor from a smartphone or any device able to browse a webpage (with AJAX!).
 The project was started as I only had one remote for my garage. How fun was it to buy a second one? Not enough.
